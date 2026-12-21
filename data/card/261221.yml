@@ -1,0 +1,111 @@
+about:
+  description: "yubikey-agent is a seamless ssh-agent for YubiKeys."
+  license: BSD-3-Clause
+  homepage: https://filippo.io/yubikey-agent
+  head: 3fbf4c1
+  archived: false
+  latestVersion: ""
+  latestRelease: ""
+  latestPrerelease: ""
+  collectedAt: 2026-12-21T06:06:21Z
+timeline:
+  created: 2020-04-25
+  lastCommit: 2026-12-20
+  lastVersion: 
+  lastRelease: 
+  lastPrerelease: 
+popularity:
+  star: 2958
+  watcher: 57
+  fork: 169
+  release: 0
+  contributor: 45
+  pullRequest: 58
+  issue: 119
+language:
+  Go: 566136
+  Python: 1995
+totalBytes: 568131
+recent:
+  last30d:
+    since: 2026-11-21
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 1
+    commit: 100
+  last60d:
+    since: 2026-10-22
+    release: 0
+    mergedPR: 0
+    openPR: 2
+    closedIssue: 0
+    openIssue: 1
+    commit: 100
+  last90d:
+    since: 2026-09-22
+    release: 0
+    mergedPR: 0
+    openPR: 2
+    closedIssue: 0
+    openIssue: 2
+    commit: 100
+  last180d:
+    since: 2026-06-24
+    release: 0
+    mergedPR: 0
+    openPR: 2
+    closedIssue: 1
+    openIssue: 2
+    commit: 100
+  last360d:
+    since: 2025-12-26
+    release: 0
+    mergedPR: 0
+    openPR: 4
+    closedIssue: 2
+    openIssue: 3
+    commit: 102
+  last720d:
+    since: 2024-12-31
+    release: 0
+    mergedPR: 0
+    openPR: 6
+    closedIssue: 7
+    openIssue: 5
+    commit: 105
+total:
+  release: 0
+  mergedPR: 20
+  openPR: 14
+  closedIssue: 76
+  openIssue: 43
+  commit: 243
+---
+path: /home/runner/.x-repo/github.com/FiloSottile/yubikey-agent
+collectedAt: 2026-12-21T06:06:22Z
+loc:
+  Go:
+    code: 14357
+    comments: 2362
+    blanks: 1369
+    files: 45
+  Python:
+    code: 41
+    comments: 14
+    blanks: 4
+    files: 1
+  Markdown:
+    code: 0
+    comments: 177
+    blanks: 90
+    files: 2
+total:
+  code: 14398
+  comments: 2553
+  blanks: 1463
+  files: 48
+---
+
+---
