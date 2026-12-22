@@ -14,13 +14,14 @@ x install yubikey-agent
 
 ## Code insight
 
-Total: **14,398** lines of code across **48** files in the top 5 languages.
+Total: **14,592** lines of code across **51** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 14,357 | 2,362 | 1,369 | 45 |
+| Go | 14,550 | 2,416 | 1,395 | 47 |
 | Python | 41 | 14 | 4 | 1 |
-| Markdown | 0 | 177 | 90 | 2 |
+| Bitbake | 1 | 2 | 0 | 1 |
+| Markdown | 0 | 191 | 97 | 2 |
 
 ## Source
 
@@ -30,22 +31,22 @@ Total: **14,398** lines of code across **48** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,958 · **Forks**: 169 · **Open issues**: 119 · **Contributors**: 45
+- **Stars**: 3,064 · **Forks**: 171 · **Open issues**: 120 · **Contributors**: 46
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 20 · **Open PRs**: 14 · **Closed issues**: 76 · **Open issues**: 43 · **Commits**: 243
+- **Releases**: 0 · **Merged PRs**: 21 · **Open PRs**: 14 · **Closed issues**: 78 · **Open issues**: 42 · **Commits**: 248
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 1 | 100 |
-| last60d | 2026-10-22 | 0 | 0 | 2 | 0 | 1 | 100 |
-| 90d | 2026-09-22 | 0 | 0 | 2 | 0 | 2 | 100 |
-| last180d | 2026-06-24 | 0 | 0 | 2 | 1 | 2 | 100 |
-| 360d | 2025-12-26 | 0 | 0 | 4 | 2 | 3 | 102 |
-| last720d | 2024-12-31 | 0 | 0 | 6 | 7 | 5 | 105 |
+| 30d | 2026-11-22 | 0 | 1 | 0 | 1 | 1 | 105 |
+| last60d | 2026-10-23 | 0 | 1 | 2 | 1 | 1 | 105 |
+| 90d | 2026-09-23 | 0 | 1 | 2 | 2 | 1 | 105 |
+| last180d | 2026-06-25 | 0 | 1 | 2 | 3 | 1 | 105 |
+| 360d | 2025-12-27 | 0 | 1 | 4 | 4 | 2 | 107 |
+| last720d | 2025-01-01 | 0 | 1 | 6 | 9 | 4 | 110 |
 
 ## Improve this data
 
@@ -56,4 +57,4 @@ Install metadata for yubikey-agent lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:06:42Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:59:19Z._
