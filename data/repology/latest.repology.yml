@@ -5,7 +5,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: 0.1.6-r24
-  status: newest
+  status: outdated
   summary: Seamless ssh-agent for YubiKeys
   maintainers:
     - michal@polanski.me
@@ -17,7 +17,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: 0.1.6-1
-  status: newest
+  status: outdated
   summary: A seamless ssh-agent for YubiKeys
   maintainers:
     - fallback-mnt-aur@repology
@@ -61,7 +61,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: 0.1.6-4
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - taowa@debian.org
@@ -75,7 +75,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: 0.1.6-4
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - taowa@debian.org
@@ -104,7 +104,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: 0.1.6-4
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - taowa@debian.org
@@ -116,7 +116,7 @@
   visiblename: security/yubikey-agent
   version: 0.1.6
   origversion: 0.1.6_41
-  status: newest
+  status: outdated
   summary: Seamless ssh-agent for YubiKeys
   maintainers:
     - egypcio@freebsd.org
@@ -125,7 +125,7 @@
 - repo: homebrew
   srcname: yubikey-agent
   visiblename: yubikey-agent
-  version: 0.1.6
+  version: 0.2.0
   origversion: null
   status: newest
   summary: Seamless ssh-agent for YubiKeys and other PIV tokens
@@ -144,7 +144,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: 0.1.6-4
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - taowa@debian.org
@@ -155,7 +155,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: null
-  status: newest
+  status: outdated
   summary: A seamless ssh-agent for YubiKeys
   maintainers:
     - philip.g.potter@gmail.com
@@ -167,7 +167,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: null
-  status: newest
+  status: outdated
   summary: Seamless ssh-agent for YubiKeys
   maintainers:
     - philip.g.potter@gmail.com
@@ -179,7 +179,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: null
-  status: newest
+  status: outdated
   summary: Seamless ssh-agent for YubiKeys
   maintainers:
     - philip.g.potter@gmail.com
@@ -191,7 +191,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: null
-  status: newest
+  status: outdated
   summary: Seamless ssh-agent for YubiKeys
   maintainers:
     - philip.g.potter@gmail.com
@@ -203,7 +203,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: null
-  status: newest
+  status: outdated
   summary: Seamless ssh-agent for YubiKeys
   maintainers:
     - philip.g.potter@gmail.com
@@ -215,7 +215,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: null
-  status: newest
+  status: outdated
   summary: Seamless ssh-agent for YubiKeys
   maintainers:
     - philip.g.potter@gmail.com
@@ -225,7 +225,7 @@
 - repo: nix_unstable
   srcname: yubikey-agent
   visiblename: yubikey-agent
-  version: 0.1.6
+  version: 0.2.0
   origversion: null
   status: newest
   summary: Seamless ssh-agent for YubiKeys
@@ -235,7 +235,7 @@
   licenses:
     - BSD-3-Clause
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: yubikey-agent
   binnames:
     - yubikey-agent
@@ -250,7 +250,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: yubikey-agent
   binnames:
     - yubikey-agent
@@ -317,7 +317,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: 0.1.6-4
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - taowa@debian.org
@@ -420,7 +420,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: 0.1.6-4
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - taowa@debian.org
@@ -434,7 +434,7 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: 0.1.6-4
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - taowa@debian.org
@@ -448,9 +448,21 @@
   visiblename: yubikey-agent
   version: 0.1.6
   origversion: 0.1.6-4
-  status: newest
+  status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
     - taowa@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: yubikey-agent
+  binname: yubikey-agent
+  visiblename: yubikey-agent
+  version: 0.1.6
+  origversion: 0.1.6-1
+  status: outdated
+  summary: A seamless ssh-agent for YubiKeys
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - BSD
