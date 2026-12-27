@@ -31,7 +31,7 @@ x install yubikey-agent
 
 ## 流行度
 
-- **Star**: 3,110 · **Fork**: 170 · **开放 issue**: 121 · **贡献者**: 46
+- **Star**: 3,113 · **Fork**: 170 · **开放 issue**: 121 · **贡献者**: 46
 
 ## 累计统计
 
@@ -41,27 +41,12 @@ x install yubikey-agent
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 2 | 0 | 1 | 2 | 108 |
-| last60d | 2026-10-27 | 0 | 2 | 2 | 1 | 2 | 108 |
-| 90d | 2026-09-27 | 0 | 2 | 2 | 2 | 2 | 108 |
-| last180d | 2026-06-29 | 0 | 2 | 2 | 3 | 2 | 108 |
-| 360d | 2025-12-31 | 0 | 2 | 4 | 4 | 3 | 110 |
-| last720d | 2025-01-05 | 0 | 2 | 6 | 9 | 5 | 113 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/yubikey-agent) 上共有 **35** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**32** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.1.6` | ⚠️ outdated |
-| Debian 14 | `0.1.6` | ⚠️ outdated |
-| Debian 13 | `0.1.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.1.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.1.4` | ⚠️ outdated |
-| Homebrew | `0.2.0` | ✅ latest |
-| Nix unstable | `0.2.0` | ✅ latest |
-| Alpine edge | `0.1.6` | ⚠️ outdated |
+| 30d | 2026-11-27 | 0 | 2 | 0 | 1 | 2 | 108 |
+| last60d | 2026-10-28 | 0 | 2 | 2 | 1 | 2 | 108 |
+| 90d | 2026-09-28 | 0 | 2 | 2 | 2 | 2 | 108 |
+| last180d | 2026-06-30 | 0 | 2 | 2 | 3 | 2 | 108 |
+| 360d | 2026-01-01 | 0 | 2 | 4 | 4 | 3 | 110 |
+| last720d | 2025-01-06 | 0 | 2 | 6 | 9 | 5 | 113 |
 
 ## 改进这些数据
 
@@ -72,4 +57,4 @@ yubikey-agent 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:28:54Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:20:39Z._
